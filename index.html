@@ -1,27 +1,93 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>CAKE</title>
-  <style>
-    body {
-      text-align: center;
-      font-family: Arial;
-      background: #ffeef5;
-      padding-top: 50px;
-    }
-    img {
-      width: 300px;
-      border-radius: 20px;
-      cursor: pointer;
-    }
-  </style>
-</head>
-<body>
-  <h1>LOOK AT THIS CAKE</h1>
-  <p>Click the cake to eat it! :cake: </p>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Treats 🍰</title>
 
-  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-    <img src="https://placekitten.com/400/300" alt="Cute cat">
-  </a>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #fff4d6);
+    color: #75445b;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card {
+    background: white;
+    width: 85%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(150, 80, 120, 0.15);
+  }
+
+  h1 {
+    color: #e17aa8;
+  }
+
+  .cake {
+    font-size: 100px;
+    margin: 15px;
+    animation: bounce 2s infinite;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  button {
+    background: #f3a6c6;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.2s;
+  }
+
+  button:hover {
+    background: #e17aa8;
+    transform: scale(1.05);
+  }
+
+  .sprinkles {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="sprinkles">🍓 🍬 🍒</div>
+
+  <h1>Sweet Treats!</h1>
+
+  <div class="cake">🍰</div>
+
+  <p>Freshly baked happiness, served just for you!</p>
+  <p>Ready for a little surprise?</p>
+
+  <button onclick="window.location.href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'">
+    Get your surprise ✨
+  </button>
+
+  <div class="sprinkles">🍭 🧁 🍓</div>
+</div>
+
 </body>
 </html>
